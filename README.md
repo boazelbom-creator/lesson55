@@ -85,8 +85,8 @@ The plot contains four panels:
 | Parameter | Default | Description |
 |---|---|---|
 | `TICKER` | `SPY` | Stock ticker to train on |
-| `EPISODES` | `20` | Number of training episodes |
-| `MAX_STEPS` | `100` | Max steps per episode |
+| `EPISODES` | `50` | Number of training episodes |
+| `MAX_STEPS` | `150` | Max steps per episode |
 | `BATCH_SIZE` | `16` | Replay buffer sample size |
 | `TRAIN_EVERY` | `7` | Steps between training updates |
 | `MIN_BUFFER` | `32` | Min buffer size before training |

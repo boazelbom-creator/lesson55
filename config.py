@@ -3,7 +3,7 @@ CONFIG = {
     "PERIOD": "1y",          # 1y gives ~252 days; 6mo (~126 days) leaves too few val windows with W=30
     "WINDOW_SIZE": 30,
     "TRAIN_SPLIT": 0.8,
-    "EPISODES": 100,
+    "EPISODES": 50,
     "MAX_STEPS": 150,
     "BATCH_SIZE": 16,
     "TRAIN_EVERY": 7,
