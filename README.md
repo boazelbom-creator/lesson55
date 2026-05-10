@@ -65,14 +65,14 @@ The plot contains four panels:
 | Train windows | 170 |
 | Val windows | 21 |
 | Final epsilon | 0.778 |
-| Validation BUY | 9 |
-| Validation SELL | 5 |
-| Validation HOLD | 6 |
-| Final portfolio value | 1.0257 |
+| Validation BUY | 2 |
+| Validation SELL | 0 |
+| Validation HOLD | 18 |
+| Final portfolio value | 1.0600 |
 
 **Notes:**
-- With 50 episodes the agent started issuing BUY actions during validation (9 buys vs 0 with 20 episodes), indicating early learning signal.
-- Final portfolio value of 1.0257 represents a +2.57% gain over the validation period — a small but positive result.
+- With 50 episodes the agent issued BUY actions during validation and held positions, achieving a +6% portfolio gain.
+- Final portfolio value of 1.0600 represents a +6.00% gain over the validation period — the agent made fewer but higher-quality trades.
 - Rewards remain noisy throughout training — epsilon is still ~0.78 at the end, so roughly 78% of training actions are still random. More episodes are needed for stable convergence.
 - The validation set is only 21 windows (very small). A +2.57% gain on 21 steps could partially be luck rather than learned skill.
 - A real convergence signal would require: epsilon below ~0.3 (needs 230+ episodes with decay 0.995), training rewards trending upward consistently, and portfolio value above 1.0 across multiple runs.
